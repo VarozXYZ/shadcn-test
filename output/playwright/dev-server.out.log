@@ -1,0 +1,21 @@
+
+> shadcn-test@0.0.1 dev
+> turbo dev
+
+
+   • Packages in scope: @workspace/ui, web
+   • Running dev in 2 packages
+   • Remote caching disabled
+
+web:dev: cache bypass, force executing e0d9e0cf4f1d39ca
+web:dev: 
+web:dev: > web@0.0.1 dev
+web:dev: > vite
+web:dev: 
+web:dev: Port 5173 is in use, trying another one...
+web:dev: 
+web:dev:   [32m[1mVITE[22m v7.3.1[39m  [2mready in [0m[1m306[22m[2m[0m ms[22m
+web:dev: 
+web:dev:   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+web:dev: [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+web:dev: ^C^C
